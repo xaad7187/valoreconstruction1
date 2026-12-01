@@ -1,0 +1,1 @@
+import{o as e}from"./jsx-runtime-DVpe7PXp.js";import{c as t,l as n,o as r,s as i}from"./leaflet-coVbjBAM.js";var a=e(t(),1),o=r(function({positions:e,...t},r){let o=new a.Polyline(e,t);return i(o,n(r,{overlayContainer:o}))},function(e,t,n){t.positions!==n.positions&&e.setLatLngs(t.positions)});export{o as t};

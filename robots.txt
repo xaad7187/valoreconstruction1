@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /auth
+Disallow: /profile
+Disallow: /profile-edit
+Disallow: /profile-setup
+Disallow: /run-active
+Disallow: /feed
+Disallow: /squads
+Disallow: /territory-captured
+Disallow: /run/
+
+Sitemap: https://happy-bonds-mobile.lovable.app/sitemap.xml

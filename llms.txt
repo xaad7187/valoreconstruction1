@@ -1,0 +1,12 @@
+# PaceWar
+
+> Gamified turf-war fitness PWA: trace GPS loops on your runs to claim real-world territory, then defend it from rival runners.
+
+PaceWar turns every run into a competitive territory battle. Runners trace closed GPS loops around city blocks, parks, and neighborhoods; closing the shape claims the land inside as their own. Overlapping a rival's territory carves it out. Territories decay after 7 days, so daily runs are needed to defend them.
+
+## Pages
+
+- [Home](/): Splash and intro to PaceWar.
+- [Onboarding](/onboarding): How turf claiming, stealing, and defending work.
+- [Map](/map): Live battlefield map showing territories and runners.
+- [Leaderboard](/leaderboard): Top runners globally and by city, ranked by territory captured.
